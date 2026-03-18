@@ -16,7 +16,7 @@
  ║   Shipping fast. Learning always.                            ║
  ║                                                              ║
  ║   > ls ./current-stack                                       ║
- ║   TypeScript  React  Next.js  Node.js  Tailwind              ║
+ ║   TypeScript  Vue.js  Nuxt  Node.js  Tailwind               ║
  ║                                                              ║
  ╚══════════════════════════════════════════════════════════════╝
 ```
@@ -69,13 +69,16 @@ Cartes de fidélité digitales pour commerçants avec notifications push personn
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![OVH](https://img.shields.io/badge/OVH-123F6D?style=for-the-badge&logo=ovh&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
 </div>
@@ -124,7 +127,7 @@ Cartes de fidélité digitales pour commerçants avec notifications push personn
 ```
 const nathan = {
     code:      ["TypeScript", "JavaScript"],
-    tools:     ["React", "Next.js", "Node.js", "Tailwind"],
+    tools:     ["Vue.js", "Nuxt", "Node.js", "NestJS", "Tailwind"],
     focus:     "Building SaaS products 🚀",
     location:  "France 🇫🇷",
     motto:     "Ship fast, iterate faster."
